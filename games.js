@@ -1,4 +1,15 @@
 
+prepend("uZqMRt6Luvhtz3DEFigvm", "endDate", "");
+prepend("uZqMRt6Luvhtz3DEFigvm", "source", "");
+prepend("uZqMRt6Luvhtz3DEFigvm", "log", "[{\"text\":\"I finished the campaign!\",\"date\":\"2026-11-07\"}]");
+
+prepend("WE7tiaAoKigxJpaLVlYUY", "status", "Unbeaten");
+prepend("WE7tiaAoKigxJpaLVlYUY", "name", "The Legend of Zelda: Ocarina of Time (Remake)");
+prepend("WE7tiaAoKigxJpaLVlYUY", "platform", "Switch 2");
+prepend("WE7tiaAoKigxJpaLVlYUY", "addedDate", "2026-11-08");
+prepend("WE7tiaAoKigxJpaLVlYUY", "startDate", "2026-11-08");
+
+
 prepend("Wrv3GMcSvzVlw5x6XHEdp", "status", "Unbeaten");
 prepend("Wrv3GMcSvzVlw5x6XHEdp", "name", "Star Wars Galactic Racer");
 prepend("Wrv3GMcSvzVlw5x6XHEdp", "platform", "PS5");
