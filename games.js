@@ -1,4 +1,10 @@
 
+prepend("WE7tiaAoKigxJpaLVlYUY", "comment", "");
+prepend("WE7tiaAoKigxJpaLVlYUY", "endDate", "");
+prepend("WE7tiaAoKigxJpaLVlYUY", "source", "");
+prepend("WE7tiaAoKigxJpaLVlYUY", "log", "[{\"text\":\"To the Forest Temple!\",\"date\":\"2026-11-09\"}]");
+
+
 prepend("uZqMRt6Luvhtz3DEFigvm", "endDate", "");
 prepend("uZqMRt6Luvhtz3DEFigvm", "source", "");
 prepend("uZqMRt6Luvhtz3DEFigvm", "log", "[{\"text\":\"I finished the campaign!\",\"date\":\"2026-11-07\"}]");
