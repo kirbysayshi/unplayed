@@ -1,4 +1,13 @@
 
+prepend("uZqMRt6Luvhtz3DEFigvm", "status", "Beaten");
+prepend("uZqMRt6Luvhtz3DEFigvm", "log", "[{\"text\":\"I finished the campaign!\",\"date\":\"2026-11-07\"},{\"text\":\"I've been playing some of the War Room maps, just for fun. It's kind of the perfect commute game. I'm somewhat ready to move on though.\",\"date\":\"2026-11-15\"}]");
+prepend("uZqMRt6Luvhtz3DEFigvm", "endDate", "2026-11-15");
+
+prepend("WE7tiaAoKigxJpaLVlYUY", "status", "Beaten");
+prepend("WE7tiaAoKigxJpaLVlYUY", "log", "[{\"text\":\"To the Forest Temple!\",\"date\":\"2026-11-09\"},{\"text\":\"The cosy-est sad game I know of. Why can't Nintendo provide good voice direction and script? It's always a little off. Regardless, an incredible remake: I'm confident that if I recommend this game, they have a change to have the same experience I did as a pre-teen.\",\"date\":\"2026-11-15\"}]");
+prepend("WE7tiaAoKigxJpaLVlYUY", "endDate", "2026-11-15");
+
+
 prepend("WE7tiaAoKigxJpaLVlYUY", "comment", "");
 prepend("WE7tiaAoKigxJpaLVlYUY", "endDate", "");
 prepend("WE7tiaAoKigxJpaLVlYUY", "source", "");
