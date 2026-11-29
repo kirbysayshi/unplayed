@@ -1,4 +1,12 @@
 
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "status", "Unbeaten");
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "name", "007 First Light");
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "platform", "PS5");
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "comment", "wow you get to pick your watch");
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "addedDate", "2026-11-28");
+prepend("aFAg2Tb8AsuIPRCqPZE3b", "startDate", "2026-11-28");
+
+
 prepend("uZqMRt6Luvhtz3DEFigvm", "status", "Beaten");
 prepend("uZqMRt6Luvhtz3DEFigvm", "log", "[{\"text\":\"I finished the campaign!\",\"date\":\"2026-11-07\"},{\"text\":\"I've been playing some of the War Room maps, just for fun. It's kind of the perfect commute game. I'm somewhat ready to move on though.\",\"date\":\"2026-11-15\"}]");
 prepend("uZqMRt6Luvhtz3DEFigvm", "endDate", "2026-11-15");
